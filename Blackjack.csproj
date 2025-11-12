@@ -1,0 +1,5 @@
+<ItemGroup>
+  <Content Include="cards\**\*">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </Content>
+</ItemGroup>
